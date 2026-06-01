@@ -1,6 +1,6 @@
-# bibimbap-compose-study
+# bibimbap-android-study
 
-비빔밥 동아리 스터디 실습용 **Android Jetpack Compose** 프로젝트입니다.
+비빔밥 동아리 스터디 실습용 **Android** 프로젝트입니다.
 Compose의 기본 UI 구성 요소를 학습하며 작성한 예제 모음이에요.
 
 ## 기술 스택
